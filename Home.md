@@ -1,1 +1,1 @@
-Welcome to the wiki-link-bug-example wiki!
+see https://github.com/orgs/community/discussions/186366
